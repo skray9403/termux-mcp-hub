@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Termux MCP Hub</string>
+    <string name="tile_label">MCP Server</string>
+</resources>

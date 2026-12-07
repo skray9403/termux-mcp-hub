@@ -1,0 +1,1 @@
+-keep class com.skray9403.mcphub.** { *; }
